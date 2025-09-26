@@ -32,12 +32,9 @@ Name of calibration image in images folder.
 *     "rotation": float # value in degrees to rotate image
 * } dict # Dictionary of image fitting parameters if Experiment.fit_images method was previously run. 
 * "image_dict": dict # Dictionary for retrieving image name by index number 
-* "kmean_group": [ # For auto-fitting image features, nearest kmean group by HSV value.
-*     155.40568757,
-*     153.75507468,
-*     111.35401764
-* ],
+* "include_expt" : bool (default True) Whether to include experiment tag on saved items, plots, etc.
 * "mask_shape": "circle", # Masking element to clip vs object radius
+* "metadata_pars"
 * "min_diff": 0.2, # Minimum fractional difference between different features. 
 *                  # diff defined as sum(arr1 - arr2)/sum([arr1,arr2])
 * "min_support": 1.0, # Minimum thickness of narrow points on feature, in voxel units.
