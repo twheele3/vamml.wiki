@@ -1,8 +1,10 @@
 # An overview of parameters and usage
 
-* array_size (int)  Default: 256
-> Size of output arrays, or XY-axis on voxel arrays.
-* "batch_size": 8, # Total number of features to generate.
+## array_size
+* int
+* Default: 256
+The size of output arrays, or XY-axis on voxel arrays.
+* batch_size": 8, # Total number of features to generate.
 * "cal_image": str, # Name of calibration image in images folder.
 * "cal_keyword": "cal", # Keyword to locate calibration image from filename
 * "downsample_size": 64, # Size to downsample arrays to for difference testing
