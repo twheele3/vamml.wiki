@@ -1,16 +1,16 @@
 # An overview of parameters and usage
 
-## array_size
+### array_size
 * int
 * Default: 256
 
 The size of output arrays, or XY-axis on voxel arrays.
-## batch_size
+### batch_size
 * int
 * Default: 8 
 
 Total number of base shapes to generate.
-## cal_image 
+### cal_image 
 * str 
 
 Name of calibration image in images folder.
